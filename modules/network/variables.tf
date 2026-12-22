@@ -33,3 +33,7 @@ variable "public_ip_address_name" {
 variable "dns_label" {
   type = string
 }
+
+variable "ssh_source_address_prefix" {
+  type        = string
+}

@@ -38,6 +38,7 @@ module "network" {
   network_security_group_name = var.network_security_group_name
   public_ip_address_name      = var.public_ip_address_name
   dns_label                   = var.dns_label
+  ssh_source_address_prefix   = var.ssh_source_address_prefix
 }
 
 module "compute" {

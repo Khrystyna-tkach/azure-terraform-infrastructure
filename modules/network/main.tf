@@ -30,7 +30,7 @@ resource "azurerm_network_security_group" "main" {
     protocol                   = "Tcp"
     source_port_range          = "*"
     destination_port_range     = "22"
-    source_address_prefix      = "194.44.23.128/32"
+    source_address_prefix      = var.ssh_source_address_prefix
     destination_address_prefix = "*"
   }
 

@@ -8,11 +8,6 @@ variable "location" {
   default = "denmarkeast"
 }
 
-variable "resource_group_location" {
-  type    = string
-  default = null
-}
-
 variable "virtual_network_name" {
   type    = string
   default = "vnet"
@@ -64,6 +59,10 @@ variable "admin_username" {
 }
 
 variable "ssh_key_public" {
+  type = string
+}
+
+variable "ssh_source_address_prefix" {
   type = string
 }
 
