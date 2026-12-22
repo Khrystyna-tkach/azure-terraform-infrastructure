@@ -16,6 +16,7 @@ git clone --depth 1 "$REPO_URL" "$WORKDIR"
 
 # Create a directory for the app and download the files.
 mkdir  -p /app
+cp -r "$WORKDIR"/app/* /app
 
 pip3 install -r /app/requirements.txt
 # Prepare application scripts
